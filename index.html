@@ -2,21 +2,14 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <title>自動遷移中...</title>
+    <title>申し込みページ</title>
 </head>
 <body>
-    <p>自動で申し込みページへ移動しています。しばらくお待ちください。</p>
+    <p>下のボタンをクリックすると申し込みページへ移動します。</p>
 
-    <form id="autoForm" action="https://idol-spot.tstar.jp/cart/performances/372854" method="POST">
-        <input name="keyword" type="hidden" value="B4ajLPeG4Hk9">
-        <input type="submit" value="移動しない場合はこちらをクリックしてください">
+    <form action="https://idol-spot.tstar.jp/cart/performances/372854/agreement" method="POST">
+        <input type="hidden" name="keyword" value="B4ajLPeG4Hk9">
+        <input type="submit" value="申し込みへ">
     </form>
-
-    <script>
-        // ページ読み込み完了時にフォームを自動送信
-        window.onload = function() {
-            document.getElementById('autoForm').submit();
-        };
-    </script>
 </body>
 </html>
